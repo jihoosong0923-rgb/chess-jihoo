@@ -67,7 +67,7 @@ function engineMove(){
 }
 function initEngine(){
  try{
-  worker=new Worker('./stockfish-19-single.js');
+  worker=new Worker('./stockfish-19-lite-single.js');
   worker.onmessage=(e)=>{
    const line=typeof e.data==='string'?e.data:String(e.data);
    if(line==='uciok'){worker.postMessage('isready');}
